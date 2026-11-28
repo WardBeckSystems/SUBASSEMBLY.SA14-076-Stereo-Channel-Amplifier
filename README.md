@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-076. A circuit-board assembly used inside mo
 
 [M521](https://wardbecksystems.github.io/WBSps.ca/PAGES/M521.html) · [M521A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M521A.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1985 - M521 - B 14-076-02-001 - SA14-076 STEREO CHANNEL AMPLIFIER - SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M521/1985%20-%20M521%20-%20B%2014-076-02-001%20-%20SA14-076%20STEREO%20CHANNEL%20AMPLIFIER%20-%20SCHEMATIC.jpg)
